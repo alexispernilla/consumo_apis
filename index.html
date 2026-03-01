@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller Consumo de APIs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Taller de Consumo de APIs</h1>
+    <p>Programación Web 2</p>
+  </header>
+
+  <main class="container">
+
+    <section class="section">
+      <h2>Galería de imágenes</h2>
+      <button id="btnCargarFotos">Cargar fotos</button>
+      <span id="estadoFotos"></span>
+      <div id="gallery" class="gallery"></div>
+    </section>
+
+    <section class="section">
+      <h2>Clima</h2>
+      <input id="ciudadInput" type="text" placeholder="Escribe una ciudad">
+      <button id="btnBuscarClima">Buscar</button>
+      <div id="climaResultado" class="card"></div>
+    </section>
+
+    <section class="section">
+      <h2>Pokédex</h2>
+      <input id="pokemonInput" type="text" placeholder="Nombre del Pokémon">
+      <button id="btnBuscarPokemon">Buscar</button>
+      <div id="pokemonResultado" class="card"></div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
